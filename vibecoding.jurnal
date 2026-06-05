@@ -1,0 +1,163 @@
+# 🧠 VIBECODING JOURNAL
+
+## Ujian Praktik Akhir Semester
+
+### Personal Portfolio Website - ReactJS
+
+**Nama:** Ridho Althafri
+
+**Kelas:** XI
+
+**Proyek:** Personal Portfolio Website
+
+**Periode Pengerjaan:** 24 – 31 Mei 2026
+
+---
+
+# 1. 📦 Definisi Stack & Arsitektur
+
+## Teknologi yang Digunakan
+
+### ReactJS
+
+Digunakan sebagai library utama untuk membangun antarmuka pengguna yang interaktif dan berbasis komponen.
+
+### Vite
+
+Digunakan untuk membuat project React karena proses build yang cepat dan konfigurasi yang sederhana.
+
+### React Router DOM
+
+Digunakan untuk mengatur navigasi antar halaman sehingga website dapat berfungsi sebagai Single Page Application (SPA).
+
+### Vanilla CSS
+
+Digunakan untuk styling seluruh website sesuai ketentuan ujian yang melarang penggunaan framework CSS seperti Tailwind CSS dan Bootstrap.
+
+### Local Storage
+
+Digunakan pada halaman Contact untuk menyimpan data sementara dari form sehingga data tidak hilang saat halaman direfresh.
+
+### Vercel
+
+Digunakan untuk melakukan deployment website agar dapat diakses secara online.
+
+---
+
+## Struktur Folder
+
+Saya membagi struktur folder menjadi beberapa bagian agar kode lebih rapi dan mudah dikelola.
+
+```text
+src/
+│
+├── assets/
+│   └── images/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── ProjectCard.jsx
+│   └── Footer.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── About.jsx
+│   ├── Projects.jsx
+│   └── Contact.jsx
+│
+├── data/
+│   ├── projects.js
+│   └── profile.js
+│
+├── styles/
+│   ├── navbar.css
+│   ├── home.css
+│   ├── about.css
+│   ├── project.css
+│   └── contact.css
+│
+├── App.jsx
+└── main.jsx
+```
+
+Alasan saya menggunakan struktur ini adalah agar komponen, data, halaman, dan styling terpisah dengan jelas sehingga proses pengembangan menjadi lebih mudah dan terorganisir.
+
+---
+
+# 2. 💡 Strategi Prompting
+
+Selama proses pengembangan, saya menggunakan AI sebagai asisten untuk membantu merancang fitur dan mempercepat proses coding.
+
+## Prompt 1
+
+Buatkan website portofolio menggunakan ReactJS dan React Router DOM dengan halaman Home, About, Projects, dan Contact. Gunakan desain modern minimalis dengan navbar mengambang (floating navbar), animasi halus, responsive di semua perangkat, serta menggunakan CSS murni tanpa framework CSS.
+
+### Hasil
+
+AI membantu menghasilkan struktur awal aplikasi beserta komponen-komponen yang dibutuhkan sehingga saya dapat fokus pada penyesuaian desain dan data pribadi.
+
+---
+
+## Prompt 2
+
+Buatkan fitur Contact Form menggunakan useState dan localStorage. Data nama, email, dan pesan harus tersimpan otomatis saat pengguna mengetik dan tetap ada ketika halaman direfresh.
+
+### Hasil
+
+AI membantu membuat logika penyimpanan dan pengambilan data dari localStorage. Saya kemudian mempelajari cara kerja useState dan useEffect untuk memastikan data dapat tersimpan dan ditampilkan kembali dengan benar.
+
+---
+
+# 3. 🔧 Log Problem Solving
+
+## Masalah yang Ditemui
+
+Saat pertama kali membuat routing menggunakan React Router DOM, halaman yang dipilih melalui navbar tidak berubah sesuai route yang diinginkan.
+
+Contohnya, ketika tombol About ditekan, halaman tetap menampilkan Home.
+
+---
+
+## Analisis Masalah
+
+Setelah memeriksa kode, saya menemukan bahwa beberapa route belum dikonfigurasi dengan benar pada file App.jsx dan beberapa link pada Navbar masih menggunakan tag biasa yang menyebabkan navigasi tidak bekerja sebagaimana mestinya.
+
+---
+
+## Cara Mengarahkan AI
+
+Saya memberikan informasi kepada AI mengenai error yang muncul serta potongan kode yang bermasalah. Saya meminta AI menjelaskan penyebab masalah dan menunjukkan bagian kode yang harus diperbaiki.
+
+---
+
+## Solusi
+
+Saya mengganti navigasi biasa menjadi komponen Link dari React Router DOM dan memastikan setiap route telah didefinisikan dengan benar pada BrowserRouter.
+
+Setelah diperbaiki:
+
+* Home mengarah ke "/"
+* About mengarah ke "/about"
+* Projects mengarah ke "/project"
+* Contact mengarah ke "/contact"
+
+Routing akhirnya berjalan dengan normal tanpa melakukan reload halaman.
+
+---
+
+## Pemahaman yang Saya Dapatkan
+
+Dari masalah tersebut saya memahami bahwa:
+
+1. React Router membutuhkan konfigurasi route yang sesuai.
+2. Navigasi SPA harus menggunakan Link atau NavLink.
+3. BrowserRouter berfungsi sebagai pengatur utama navigasi React.
+4. Error tidak selalu berasal dari logika program, tetapi bisa juga karena struktur routing yang kurang tepat.
+
+---
+
+# Kesimpulan
+
+Melalui proyek ini saya belajar bahwa AI bukan pengganti programmer, melainkan alat bantu yang dapat mempercepat proses pengembangan. Sebagai developer, saya tetap harus memahami struktur aplikasi, logika program, dan cara menyelesaikan masalah yang muncul.
+
+Saya menggunakan AI untuk membantu merancang struktur aplikasi, memberikan ide desain, serta menjelaskan solusi ketika terjadi bug. Namun keputusan akhir dan pemahaman terhadap kode tetap menjadi tanggung jawab saya sebagai pengembang.
