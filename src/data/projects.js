@@ -7,7 +7,7 @@ const projects = [
     tech: ["ReactJS", "JavaScript", "CSS"],
     image: "https://placehold.co/600x400/2563EB/FFFFFF?text=Card+App",
     buttonText: "Lihat Project",
-    link: "#"
+    link: "https://projek-1-nine.vercel.app/"
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const projects = [
     tech: ["ReactJS", "JavaScript", "CSS", "Local Storage"],
     image: "https://placehold.co/600x400/60A5FA/FFFFFF?text=To-Do+List",
     buttonText: "Lihat Project",
-    link: "#"
+    link: "https://projek-2-eight.vercel.app/"
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const projects = [
     tech: ["ReactJS", "JavaScript", "CSS"],
     image: "https://placehold.co/600x400/2563EB/FFFFFF?text=Weather+Dashboard",
     buttonText: "Lihat Project",
-    link: "#"
+    link: "https://projek-3-gamma.vercel.app/"
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ const projects = [
     tech: ["ReactJS", "JavaScript", "CSS", "Local Storage"],
     image: "https://placehold.co/600x400/60A5FA/FFFFFF?text=Tahfidz+App",
     buttonText: "Lihat Project",
-    link: "#"
+    link: "https://projek-4.vercel.app/"
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ const projects = [
     tech: [],
     image: "https://placehold.co/600x400/2563EB/FFFFFF?text=Juz+27",
     buttonText: "Lihat Sertifikat",
-    link: "#"
+    link: "https://drive.google.com/file/d/1gLBXVGNU1q5_0W-VFXCHm9ITy7tIFa9B/view?usp=drive_link"
   },
   {
     id: 6,
@@ -57,7 +57,7 @@ const projects = [
     tech: [],
     image: "https://placehold.co/600x400/60A5FA/FFFFFF?text=Juz+28",
     buttonText: "Lihat Sertifikat",
-    link: "#"
+    link: "https://drive.google.com/file/d/1VYQN4MRj1qT6he5tsiSEwdWUs7xVvhXy/view?usp=drive_link"
   },
   {
     id: 7,
@@ -67,7 +67,7 @@ const projects = [
     tech: [],
     image: "https://placehold.co/600x400/2563EB/FFFFFF?text=Micro+Teaching",
     buttonText: "Lihat Dokumentasi",
-    link: "#"
+    link: "https://drive.google.com/drive/folders/1zP07dUfT5JIWo4eNmw_5O3BhVfoVX1w-?usp=drive_link"
   },
   {
     id: 8,
@@ -77,7 +77,7 @@ const projects = [
     tech: [],
     image: "https://placehold.co/600x400/60A5FA/FFFFFF?text=Certificate",
     buttonText: "Lihat Sertifikat",
-    link: "#"
+    link: "https://drive.google.com/drive/folders/1jTOX1n0YZSEu3cDzO1K2w0eF0jGgiTkW?usp=drive_link"
   }
 ];
 

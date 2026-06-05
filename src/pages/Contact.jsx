@@ -64,14 +64,14 @@ const Contact = () => {
                 <span className="contact-detail-icon">📱</span>
                 <div>
                   <p className="contact-detail-label">Phone</p>
-                  <p className="contact-detail-value">085364160008</p>
+                  <a href="tel:+6285364160008">085364160008</a>
                 </div>
               </div>
               <div className="contact-detail-item">
                 <span className="contact-detail-icon">📸</span>
                 <div>
                   <p className="contact-detail-label">Instagram</p>
-                  <p className="contact-detail-value">@ridhhoo29</p>
+                  <a href="https://www.instagram.com/ridhhoo29/" target="_blank" rel="noopener noreferrer">@ridhhoo29</a>
                 </div>
               </div>
             </div>
